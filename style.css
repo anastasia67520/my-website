@@ -1,0 +1,11 @@
+body {
+  background #f0f8ff;
+  font-family : sans-serif;
+  text-align : center;
+button {
+padding : 10 px 20 px;      {
+background-color : #ff4757
+color : white;
+border : none;
+border-radius : 5px;
+cursor : pointer;
